@@ -1,4 +1,4 @@
-# Real-Time Haptic Distance-Monitoring & Collision Alert System
+# Real-Time Haptic Navigation Wearable for the Visually Impaired
 
 ![Platform](https://img.shields.io/badge/Platform-ESP8266%20NodeMCU%20v2-blue)
 ![RTOS](https://img.shields.io/badge/RTOS-FreeRTOS%20(SDK%20v1.5)-green)
