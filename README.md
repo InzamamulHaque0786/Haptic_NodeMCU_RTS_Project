@@ -82,21 +82,27 @@ flowchart LR
 * **Toolchain:** PlatformIO Core (`platform-espressif8266 v4.2.1`), Xtensa LX106 GCC (`4.8.2`), `esptool.py`
 
 ---
-
 ## Build, Flash & Monitor
-
 ```bash
-# Clone the repository
-git clone [https://github.com/InzamamulHaque0786/Haptic_NodeMCU_RTS_Project.git](https://github.com/InzamamulHaque0786/Haptic_NodeMCU_RTS_Project.git)
+
+# 1. Clone the repository
+git clone https://github.com/InzamamulHaque0786/Haptic_NodeMCU_RTS_Project.git
 cd Haptic_NodeMCU_RTS_Project
 
-# Compile and flash firmware to NodeMCU
+# 2. Set up Python virtual environment and install PlatformIO
+python3 -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip platformio
+
+# 3. Grant USB serial port permission (Linux, after plugging in NodeMCU)
+sudo chmod 666 /dev/ttyUSB0
+
+# 4. Compile and flash firmware to NodeMCU
 pio run -t upload
 
-# Open UART0 serial monitor at 115200 baud
-pio device monitor
+# 5. Open UART0 serial monitor at 115200 baud
+pio device monitor -b 115200
 ```
-
 ---
 
 ## Author
